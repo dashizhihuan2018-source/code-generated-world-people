@@ -1,0 +1,122 @@
+[
+  {
+    "number": "RW0001",
+    "id": "people-hq-stripe-walker",
+    "name": "绿条纹衫步行者",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0015/HSR0015-Body-035",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0002",
+    "id": "people-hq-striped-polo",
+    "name": "持杯通话的男子",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0023/HSR0023-Body-052",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0003",
+    "id": "people-hq-winter-commuter",
+    "name": "抱臂等候的人",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0027/HSR0027-Body-006",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0004",
+    "id": "people-hq-jogger",
+    "name": "慢跑者",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0028/HSR0028-Body-093",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0005",
+    "id": "people-hq-waving-neighbor",
+    "name": "挥手致意的人",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0040/HSR0040-Body-039",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0006",
+    "id": "people-hq-varsity-jacket",
+    "name": "整理夹克的人",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0042/HSR0042-Body-014",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0007",
+    "id": "people-hq-pointing-guide",
+    "name": "侧身指路的人",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0081/HSR0081-Body-033",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0008",
+    "id": "people-hq-stretching-athlete",
+    "name": "拉伸的运动者",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0102/HSR0102-Body-073",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0009",
+    "id": "people-hq-cardigan-walker",
+    "name": "灰开衫步行者",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0112/HSR0112-Body-036",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0010",
+    "id": "people-hq-coat-carrier",
+    "name": "手搭外套的行人",
+    "author": "Digital Reality Lab",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/tree/9cc5e9c138dd310dc88c95c80e5db0a3ecb7971a/data/HSR0161/HSR0161-Body-015",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0011",
+    "id": "people-hq-artec-plaid-shirt",
+    "name": "格纹衬衫男子",
+    "author": "Artec Group inc. / Artec 3D",
+    "license": "CC BY 3.0 Unported",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://www.artec3d.com/3d-models/full-body-scan",
+    "origin": "collected"
+  },
+  {
+    "number": "RW0012",
+    "id": "people-hq-artec-flexing-athlete",
+    "name": "屈臂展示的训练者",
+    "author": "Artec Group inc. / Artec 3D",
+    "license": "CC BY 3.0 Unported",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://www.artec3d.com/3d-models/body-scan",
+    "origin": "collected"
+  }
+]
