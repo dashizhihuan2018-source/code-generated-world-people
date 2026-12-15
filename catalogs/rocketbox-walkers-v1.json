@@ -1,0 +1,468 @@
+{
+  "assets": [
+    {
+      "id": "people-rocketbox-f01",
+      "path": "assets/dca7b2d54fed3323b7e4/people-rocketbox-f01.glb",
+      "bytes": 965084,
+      "sha256": "dca7b2d54fed3323b7e4dec070feae8586abe23db77c166e13a76a7b816f82df",
+      "sourceName": "Female_Adult_01",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "f_walk_neutral",
+      "idle": "f_idle_neutral_01",
+      "stride": 1.5966254472732544,
+      "triangles": 8732
+    },
+    {
+      "id": "people-rocketbox-f04",
+      "path": "assets/3d8300afcaa6021b3230/people-rocketbox-f04.glb",
+      "bytes": 994912,
+      "sha256": "3d8300afcaa6021b3230cb02738985674635bab3abd86a7b0464ccc827a59fc2",
+      "sourceName": "Female_Adult_04",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "f_walk_neutral_01",
+      "idle": "f_idle_neutral_01",
+      "stride": 1.4565207958221436,
+      "triangles": 9284
+    },
+    {
+      "id": "people-rocketbox-f05",
+      "path": "assets/91ab5bad0f9f50d25d58/people-rocketbox-f05.glb",
+      "bytes": 1040372,
+      "sha256": "91ab5bad0f9f50d25d580219589bf3d533ae87dc6bcf7243c0beb0f265b4a747",
+      "sourceName": "Female_Adult_05",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "f_walk_neutral",
+      "idle": "f_idle_neutral_01",
+      "stride": 1.5966254472732544,
+      "triangles": 8288
+    },
+    {
+      "id": "people-rocketbox-f07",
+      "path": "assets/e89f996386daf6e16471/people-rocketbox-f07.glb",
+      "bytes": 932104,
+      "sha256": "e89f996386daf6e16471cc7f53d8dc0ab3d37b4aaa50fcb04537b1a3cb8ef1e6",
+      "sourceName": "Female_Adult_07",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "f_walk_neutral_01",
+      "idle": "f_idle_neutral_01",
+      "stride": 1.4565207958221436,
+      "triangles": 8308
+    },
+    {
+      "id": "people-rocketbox-f17",
+      "path": "assets/5295a01d5f0d27fc67c9/people-rocketbox-f17.glb",
+      "bytes": 936072,
+      "sha256": "5295a01d5f0d27fc67c92275ddcf8fa540cf7ac0e5846ac42633cd6998d003f1",
+      "sourceName": "Female_Adult_17",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_17",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "f_walk_neutral_01",
+      "idle": "f_idle_neutral_01",
+      "stride": 1.4565207958221436,
+      "triangles": 8516
+    },
+    {
+      "id": "people-rocketbox-m03",
+      "path": "assets/2cc5e9ce2f8521330010/people-rocketbox-m03.glb",
+      "bytes": 993116,
+      "sha256": "2cc5e9ce2f852133001055b344a7b2e31eaf3855553e16f66447e1fb8ad3a835",
+      "sourceName": "Male_Adult_03",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "m_walk_neutral",
+      "idle": "m_idle_neutral_01",
+      "stride": 1.4958643913269043,
+      "triangles": 7200
+    },
+    {
+      "id": "people-rocketbox-m06",
+      "path": "assets/7d88b56ddbe62a4b1f28/people-rocketbox-m06.glb",
+      "bytes": 898788,
+      "sha256": "7d88b56ddbe62a4b1f28e94fe141ceaf8e2dec92829886fffc329574e09a3cb2",
+      "sourceName": "Male_Adult_06",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "m_walk_neutral",
+      "idle": "m_idle_neutral_01",
+      "stride": 1.4958643913269043,
+      "triangles": 7456
+    },
+    {
+      "id": "people-rocketbox-m07",
+      "path": "assets/d58c352e4c452ad3ca32/people-rocketbox-m07.glb",
+      "bytes": 782744,
+      "sha256": "d58c352e4c452ad3ca323260c1526ee7f273ba24ea65e1da087882071e0338e1",
+      "sourceName": "Male_Adult_07",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "m_walk_neutral_01",
+      "idle": "m_idle_neutral_01",
+      "stride": 1.2140403985977173,
+      "triangles": 7588
+    },
+    {
+      "id": "people-rocketbox-m10",
+      "path": "assets/3a5d9fb16a7154a4eec3/people-rocketbox-m10.glb",
+      "bytes": 726100,
+      "sha256": "3a5d9fb16a7154a4eec3eecd658848c03c573bcbbdd72ea96c01815e24cc99c5",
+      "sourceName": "Male_Adult_10",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "m_walk_neutral_01",
+      "idle": "m_idle_neutral_01",
+      "stride": 1.2140403985977173,
+      "triangles": 6732
+    },
+    {
+      "id": "people-rocketbox-m12",
+      "path": "assets/73ffc6cae2e7329ff6b1/people-rocketbox-m12.glb",
+      "bytes": 760500,
+      "sha256": "73ffc6cae2e7329ff6b101d18bc31919725683db13e3fcfbf3266ae563e9c19b",
+      "sourceName": "Male_Adult_12",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_12",
+      "author": "Microsoft Rocketbox",
+      "license": "MIT",
+      "walk": "m_walk_neutral",
+      "idle": "m_idle_neutral_01",
+      "stride": 1.4958643913269043,
+      "triangles": 6722
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "f_idle_neutral_01.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx",
+      "size": 2959360,
+      "sha256": "fd68b33ea9e290dc734ca8c3a71ef5842bb2dfe719853ff84f6336d06d39fdcb",
+      "blob": "aecf1d0089ccfc0c381d5395294bb1c8fe0e63ae"
+    },
+    {
+      "file": "m_idle_neutral_01.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+      "size": 2418544,
+      "sha256": "818cc185af21390575f7fbfdeb3012ba2ce5969fbcb220ea725a2617b339a6e2",
+      "blob": "a2d92c3326a9c503af677c9fa6082387f060d6c4"
+    },
+    {
+      "file": "f_walk_neutral.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral.max.fbx",
+      "size": 1002832,
+      "sha256": "e210c9e34949a4eacad0a85021d4d1a59aab177ca1737e6038309896147ebae2",
+      "blob": "94d6f50765e0865eee6dd439b1ab0ca3511c784e"
+    },
+    {
+      "file": "f_walk_neutral_01.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx",
+      "size": 993792,
+      "sha256": "20238709c689d46f5864aebaa58918cc1233cb9045b24aa4d58cf2752786a73b",
+      "blob": "c4e604bcbcf46b032533707f2b10a7c4d0b4811c"
+    },
+    {
+      "file": "m_walk_neutral.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral.max.fbx",
+      "size": 958512,
+      "sha256": "93089851a370e3a117a6bd04c002815f7133fce41c6271e9eb448ca1228b154f",
+      "blob": "f8816638330d02fb31920d46851188b920d66ab1"
+    },
+    {
+      "file": "m_walk_neutral_01.max.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+      "size": 994336,
+      "sha256": "e6805ae6b6b49fe10f06c1b17b14ddde90d09b9fea689ac34793df252f44dcd0",
+      "blob": "33955a38a7db608935477e7a0fd605dee5230c0c"
+    },
+    {
+      "file": "Female_Adult_01.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Export/Female_Adult_01.fbx",
+      "size": 609152,
+      "sha256": "8cbaf86576004b96469bc80df123b97fef788f4a7bb3f3eaa616fcfaf55698a3",
+      "blob": "59e6c03fa86691cda806ef5d5b040e462c0fb9c1"
+    },
+    {
+      "file": "f001_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_color.tga",
+      "size": 12582956,
+      "sha256": "c038b01c5d05831c3f4e8c6daa18394e8a4851372acd3fcbdf30e7ee53c56cae",
+      "blob": "25852db0db1f44a0de0643ce1e09c88aef587e6f"
+    },
+    {
+      "file": "f001_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_color.tga",
+      "size": 12582956,
+      "sha256": "0d3153c59c54908d5f5194ffe3a7d882351f0dd74f9ef44ab3a2f164a3bf9d8e",
+      "blob": "0cdc62ab47da3dca01aff0bb179159865a559c63"
+    },
+    {
+      "file": "f001_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "12c9c366814e665687fe64056421213686b50a972a5ad47295f247d6a8ff7369",
+      "blob": "de21a9e69c88e539da6a5050eaceadd026e99b62"
+    },
+    {
+      "file": "Female_Adult_04.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Export/Female_Adult_04.fbx",
+      "size": 635552,
+      "sha256": "a1a0debc6851d0ffe2079b5743d3255ad115139ccd6f8c8fccfd52c49bef6dfd",
+      "blob": "cf5a84ba111473c662e1ad77ae6c68d840e4ec71"
+    },
+    {
+      "file": "f004_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_body_color.tga",
+      "size": 12582956,
+      "sha256": "02c1362ed7daed6cb3aac33dc85f8e635c9be29265c7d96515c8ca7230c50781",
+      "blob": "d087c788a3d06ddff161f7d726e5964d10ab5679"
+    },
+    {
+      "file": "f004_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_head_color.tga",
+      "size": 12582956,
+      "sha256": "61b418a825e85514541f28c5968e9e0a0d1897506f7c7bccd27eef336e1473ef",
+      "blob": "8431d9774e3d416447096367fecf4a0f75bc7ea5"
+    },
+    {
+      "file": "f004_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "cf9b868f3f2b9f48ee3d764d1b8f611df94167e393f6275c04779963b3ddd506",
+      "blob": "86f656686004a338b13026515c7395c946170352"
+    },
+    {
+      "file": "Female_Adult_05.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Export/Female_Adult_05.fbx",
+      "size": 594160,
+      "sha256": "fffbb46af5f0f0323abad47f04f6067ec6f8757a345d5e53804601bbb77feca4",
+      "blob": "274cecdf013dc574f9739f24ed52c31b19f45f0b"
+    },
+    {
+      "file": "f005_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_color.tga",
+      "size": 12582956,
+      "sha256": "e15c1c5c0a7fca62be865c426c69ecad703da904d2456d040bbba73cedae8e81",
+      "blob": "9d5cbf117974d4b0d72f5c7a5dd690d2da0713f3"
+    },
+    {
+      "file": "f005_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_color.tga",
+      "size": 12582956,
+      "sha256": "4e3be559aab4a52d5b55c65447daa8922e633cac049361386a185753d072f1e6",
+      "blob": "7cf9fba106546281fba14bb9d67c4234e45b069c"
+    },
+    {
+      "file": "f005_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "8573246d70931d4a2b0fc330024c2b3df4f450de368b4eedd21bb3276855d456",
+      "blob": "7c94e9b9b0bad515023e5e3509a58c874bce29d6"
+    },
+    {
+      "file": "Female_Adult_07.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Export/Female_Adult_07.fbx",
+      "size": 591744,
+      "sha256": "faaa677ad270784b87538d16839c179b0930a121fa0bb3fed8f3ed189b33a98a",
+      "blob": "0b8373661b0ba139a9e5bb0058c701b8760a4388"
+    },
+    {
+      "file": "f007_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_color.tga",
+      "size": 12582956,
+      "sha256": "9a2e740bce46ff2e00c8a24074ee28a1d63198024d03718d5fde6cbfe7ef0fd3",
+      "blob": "680a60b978fc8cdb769c1b934df002849c9a117f"
+    },
+    {
+      "file": "f007_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_color.tga",
+      "size": 12582956,
+      "sha256": "65e399a091d27b2e66f202ba3628c270f513f80a1ea5776771f5e9239ddeed15",
+      "blob": "002178145d7acf33268183ceb639c72e60ebb81a"
+    },
+    {
+      "file": "f007_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "c7c59dfb5f79160ac7cb88091b7c3e9148f9868008915f35ebfe29dc34e917c1",
+      "blob": "cb855dcfacb50fe670642822d9323513720d70eb"
+    },
+    {
+      "file": "Female_Adult_17.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_17/Export/Female_Adult_17.fbx",
+      "size": 593440,
+      "sha256": "777125303c2b4c493dce961b66cfc8c86ac69ee697c212ea9fe3107bfc45831f",
+      "blob": "a3c977942d7e321966d80d8e95697b752b701f47"
+    },
+    {
+      "file": "f006_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_body_color.tga",
+      "size": 12582956,
+      "sha256": "d657c9113b23c72a58bca56bcfe7c0956caea976a6144c3f53c0181b9f2b746d",
+      "blob": "9902508406abee3a281fb8d277456976920d68d4"
+    },
+    {
+      "file": "f006_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_head_color.tga",
+      "size": 12582956,
+      "sha256": "f23bfa861e036dc9a39ae8c6595bf0128f021eb762464e58f72907a9b49ecbfa",
+      "blob": "9c037ab08fb2b95a6d97123e3c558ea1e4ed9280"
+    },
+    {
+      "file": "f006_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_opacity_color.tga",
+      "size": 4194348,
+      "sha256": "2ce67c662cf20256c8bf0713e4aeff5f7be0ae3cee981df119dbc7d32111e3d0",
+      "blob": "912274783a784715593d8ca4c2132b931f994bbd"
+    },
+    {
+      "file": "Male_Adult_03.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx",
+      "size": 513728,
+      "sha256": "7064a9f50c95975c6d64ab0c5f5504364bad4ac987750728d0b5f1788fd59dcf",
+      "blob": "9e81e1cee43804851693c7874840e4f76f762126"
+    },
+    {
+      "file": "m004_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_color.tga",
+      "size": 12582956,
+      "sha256": "13686c52f5a8552a7263545f22d79aeef7269112f8b48fc1e7864a13de0b045b",
+      "blob": "6c74391f617e383371c9cd77775ebbae16998f8e"
+    },
+    {
+      "file": "m004_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_color.tga",
+      "size": 12582956,
+      "sha256": "96130ef4c94702d8ee6004ce7d1c48f4b5fb6383ad70410f7316ff4031b031e4",
+      "blob": "bc8c4b56be8bef30ea204ea772451a03457a9d85"
+    },
+    {
+      "file": "m004_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_opacity_color.tga",
+      "size": 8388652,
+      "sha256": "7b7255ae4042577edbf3dff253b2a32231db6fe281cd8781306d9e26fcf9d03a",
+      "blob": "7a705836b26da41fbd46d5cf41835bcff82b1e0d"
+    },
+    {
+      "file": "Male_Adult_06.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Export/Male_Adult_06.fbx",
+      "size": 548576,
+      "sha256": "537284add0fb8bd3bf9dd9459cba2c6d4d34de50b86dfdfef09c2c57cbf1a878",
+      "blob": "ef6f0bcc0bb271effe791b3922fe5044ca881e19"
+    },
+    {
+      "file": "m011_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_body_color.tga",
+      "size": 12582956,
+      "sha256": "f92110adc6f33c8802652e4c2f5282226e3fbee672f510b3fb765a1599dd3f91",
+      "blob": "900ab34cf22b1569fe41d5e5e1c656510484fa34"
+    },
+    {
+      "file": "m011_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_head_color.tga",
+      "size": 12582956,
+      "sha256": "b3f7731c506ae105bead54cb558c366ed9e72463565f78727365e52a90b841c5",
+      "blob": "a24a6e2f77473f30d94ae7b4a0a34515cb215ba7"
+    },
+    {
+      "file": "m011_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "7cb2146e511c1bd207f5e7f061c8b66915db1bbc15c3748c6d98469630fd346d",
+      "blob": "5b304a95d22629e6d9abf3e6515a7e6b236708f6"
+    },
+    {
+      "file": "Male_Adult_07.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Export/Male_Adult_07.fbx",
+      "size": 516064,
+      "sha256": "acad3095ae886a583ec5f30878123b933f2cd5f24030c4bcddc000113a75c0cb",
+      "blob": "58490c5a1483e873c00ad9114ebef5b5eff3eab6"
+    },
+    {
+      "file": "m013_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_color.tga",
+      "size": 12582956,
+      "sha256": "60aa05b5c4bca75696619faba64e9601eb8ad13911b0ae5c541ef420a830f268",
+      "blob": "cc86e5dd5fd1247fc15b6965c7e95876ae4074ac"
+    },
+    {
+      "file": "m013_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_color.tga",
+      "size": 12582956,
+      "sha256": "a3db4a4013f39b2e38f307588b5353398e08b6fa017f5e2554287be19f454789",
+      "blob": "3a4039e40d02b39fe4de0321d597b3cea42d7556"
+    },
+    {
+      "file": "m013_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_opacity_color.tga",
+      "size": 16777260,
+      "sha256": "d5b075decc3904150c0af6afabae65bd66ceb8a5c6b192e93557e094f9af605d",
+      "blob": "5885f9f683f682ab666290503b3503010fbab8aa"
+    },
+    {
+      "file": "Male_Adult_10.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Export/Male_Adult_10.fbx",
+      "size": 541104,
+      "sha256": "6a7a693d9a7ea6c866037f0cc8e45c5243bbcff008665b2ae505f72a6648ae00",
+      "blob": "b7ab6eb1c2e4611c6cf2435b11717de23c60fb14"
+    },
+    {
+      "file": "m024_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_color.tga",
+      "size": 12582956,
+      "sha256": "5424cf19d81306897f005a94e104cfff08dd0d75cba57734cc056baab85e12cb",
+      "blob": "b978eb0ff3fd3e6cebee133a7a2ff594b4e8eeaf"
+    },
+    {
+      "file": "m024_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_color.tga",
+      "size": 12582956,
+      "sha256": "60e12ea8f638ddeb99f315a805b907c7ddbb5ea048234b0b1e58c5bfb8bc1dd3",
+      "blob": "df934ee3e279fb844e8c8217d214d3d139587dab"
+    },
+    {
+      "file": "m024_opacity_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_opacity_color.tga",
+      "size": 4194348,
+      "sha256": "801be5b63549f6ca46c405a4d86c723735a7c4edcbb042c453bdb6fed31bfbdb",
+      "blob": "51ddd6bec6e6f3abb9a6ce2522d1416082a31474"
+    },
+    {
+      "file": "Male_Adult_12.fbx",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_12/Export/Male_Adult_12.fbx",
+      "size": 487776,
+      "sha256": "b44fa6011b934abd69954fd6c5025c1e2011e05c7892acb6bbc2e9cf70a84014",
+      "blob": "15d4f8501d5703600cb3d8a94765a3de1029aaf6"
+    },
+    {
+      "file": "m007_body_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_color.tga",
+      "size": 12582956,
+      "sha256": "9e5951e67e90ade61f33c51c9673aa1b974358dac12dc0a9abdd4b281cda6b61",
+      "blob": "1757150789a5fdcf733394ff21a60512530b4f1a"
+    },
+    {
+      "file": "m007_head_color.tga",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_color.tga",
+      "size": 12582956,
+      "sha256": "164007a5ca94b3f84b04ab77a3a7bc49f65f12af4153781dcbf429589750f7c1",
+      "blob": "e5b23c4f55e499893c2a92ec7e52d0252bee2ae3"
+    },
+    {
+      "file": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+      "size": 1066,
+      "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+      "blob": "9bcfb3ece5301a55d3a41bbd00a029ab27d61d13"
+    }
+  ]
+}
