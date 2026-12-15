@@ -1,0 +1,1 @@
+{"name":"rw-walk-cycles","private":true,"type":"module","scripts":{"test":"node test.mjs"},"dependencies":{"three":"0.180.0"}}
