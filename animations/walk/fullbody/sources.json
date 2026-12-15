@@ -1,0 +1,79 @@
+[
+  {
+    "file": "f_walk_neutral_01.max.fbx",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx",
+    "size": 993792,
+    "sha256": "20238709c689d46f5864aebaa58918cc1233cb9045b24aa4d58cf2752786a73b",
+    "blob": "c4e604bcbcf46b032533707f2b10a7c4d0b4811c"
+  },
+  {
+    "file": "m_walk_neutral.max.fbx",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral.max.fbx",
+    "size": 958512,
+    "sha256": "93089851a370e3a117a6bd04c002815f7133fce41c6271e9eb448ca1228b154f",
+    "blob": "f8816638330d02fb31920d46851188b920d66ab1"
+  },
+  {
+    "file": "Female_Adult_07.fbx",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Export/Female_Adult_07.fbx",
+    "size": 591744,
+    "sha256": "faaa677ad270784b87538d16839c179b0930a121fa0bb3fed8f3ed189b33a98a",
+    "blob": "0b8373661b0ba139a9e5bb0058c701b8760a4388"
+  },
+  {
+    "file": "f007_body_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_color.tga",
+    "size": 12582956,
+    "sha256": "9a2e740bce46ff2e00c8a24074ee28a1d63198024d03718d5fde6cbfe7ef0fd3",
+    "blob": "680a60b978fc8cdb769c1b934df002849c9a117f"
+  },
+  {
+    "file": "f007_head_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_color.tga",
+    "size": 12582956,
+    "sha256": "65e399a091d27b2e66f202ba3628c270f513f80a1ea5776771f5e9239ddeed15",
+    "blob": "002178145d7acf33268183ceb639c72e60ebb81a"
+  },
+  {
+    "file": "f007_opacity_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_opacity_color.tga",
+    "size": 16777260,
+    "sha256": "c7c59dfb5f79160ac7cb88091b7c3e9148f9868008915f35ebfe29dc34e917c1",
+    "blob": "cb855dcfacb50fe670642822d9323513720d70eb"
+  },
+  {
+    "file": "Male_Adult_06.fbx",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Export/Male_Adult_06.fbx",
+    "size": 548576,
+    "sha256": "537284add0fb8bd3bf9dd9459cba2c6d4d34de50b86dfdfef09c2c57cbf1a878",
+    "blob": "ef6f0bcc0bb271effe791b3922fe5044ca881e19"
+  },
+  {
+    "file": "m011_body_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_body_color.tga",
+    "size": 12582956,
+    "sha256": "f92110adc6f33c8802652e4c2f5282226e3fbee672f510b3fb765a1599dd3f91",
+    "blob": "900ab34cf22b1569fe41d5e5e1c656510484fa34"
+  },
+  {
+    "file": "m011_head_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_head_color.tga",
+    "size": 12582956,
+    "sha256": "b3f7731c506ae105bead54cb558c366ed9e72463565f78727365e52a90b841c5",
+    "blob": "a24a6e2f77473f30d94ae7b4a0a34515cb215ba7"
+  },
+  {
+    "file": "m011_opacity_color.tga",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_opacity_color.tga",
+    "size": 16777260,
+    "sha256": "7cb2146e511c1bd207f5e7f061c8b66915db1bbc15c3748c6d98469630fd346d",
+    "blob": "5b304a95d22629e6d9abf3e6515a7e6b236708f6"
+  },
+  {
+    "file": "LICENSE.md",
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+    "size": 1066,
+    "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+    "blob": "9bcfb3ece5301a55d3a41bbd00a029ab27d61d13"
+  }
+]
