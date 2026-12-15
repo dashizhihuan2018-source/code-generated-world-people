@@ -1,0 +1,62 @@
+{
+  "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft. MIT - see LICENSE.md",
+  "repository": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9",
+  "changes": "Blender FBX conversion, smoothing and skin refinement, atlas, in-place locomotion, materials, custom accessories and bike rig in Three.js.",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "blob": "9bcfb3ece5301a55d3a41bbd00a029ab27d61d13",
+      "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Export/Male_Adult_10.fbx",
+      "blob": "b7ab6eb1c2e4611c6cf2435b11717de23c60fb14",
+      "sha256": "6a7a693d9a7ea6c866037f0cc8e45c5243bbcff008665b2ae505f72a6648ae00"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_color.tga",
+      "blob": "b978eb0ff3fd3e6cebee133a7a2ff594b4e8eeaf",
+      "sha256": "5424cf19d81306897f005a94e104cfff08dd0d75cba57734cc056baab85e12cb"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_color.tga",
+      "blob": "df934ee3e279fb844e8c8217d214d3d139587dab",
+      "sha256": "60e12ea8f638ddeb99f315a805b907c7ddbb5ea048234b0b1e58c5bfb8bc1dd3"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Textures/m024_opacity_color.tga",
+      "blob": "51ddd6bec6e6f3abb9a6ce2522d1416082a31474",
+      "sha256": "801be5b63549f6ca46c405a4d86c723735a7c4edcbb042c453bdb6fed31bfbdb"
+    },
+    {
+      "path": "Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+      "blob": "a2d92c3326a9c503af677c9fa6082387f060d6c4",
+      "sha256": "818cc185af21390575f7fbfdeb3012ba2ce5969fbcb220ea725a2617b339a6e2"
+    },
+    {
+      "path": "Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+      "blob": "33955a38a7db608935477e7a0fd605dee5230c0c",
+      "sha256": "e6805ae6b6b49fe10f06c1b17b14ddde90d09b9fea689ac34793df252f44dcd0"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_normal.tga",
+      "blob": "52e8d633f28ffeb69b48d4939b840c8d46cbdc0e",
+      "sha256": "7a9e4d43aa92d9eaf9d85d81a6554dea6ade8196f7416b325bf8107da45ccb66"
+    },
+    {
+      "path": "Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_normal.tga",
+      "blob": "09c52c5789540a1975bfa46ba8abe00d0dfbca63",
+      "sha256": "42a8eeecd5c552b1052e5a9d2f4ced23b67fa78df4c6854ad95f21cb5e490393"
+    },
+    {
+      "path": "Assets/Animations/all_animations_max_motextr_xy/m_run_fast_01.max.fbx",
+      "blob": "3c07e032de09173b6d9e0ffd6218943bc6ebcefd",
+      "sha256": "81d096f62465ae038149e7726485133264e4a47d105d236370b00dc18c650526"
+    },
+    {
+      "path": "Assets/Animations/all_animations_max_motextr_xy/m_run_neutral.max.fbx",
+      "blob": "f6346c68a30da9b89b4d561de885818c0e2f4080",
+      "sha256": "2f5647b86022ddbb702819ce939c7012e3636796fff93d1b979ea716a71dff5f"
+    }
+  ]
+}
